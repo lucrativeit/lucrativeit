@@ -44,41 +44,20 @@ Our goal is to help businesses transform ideas into reliable digital products us
 
 ## 🛠 Technology Stack
 
-### Backend
 
-- Laravel
-- PHP
-- Node.js
-- Express.js
-
-### Frontend
-
-- React
-- Next.js
-- Vue.js
-- Bootstrap
-- Tailwind CSS
-- JavaScript
-- TypeScript
-
-### Database
-
-- MySQL
-- PostgreSQL
-- MongoDB
-- Redis
-
-### Cloud & DevOps
-
-- AWS
-- DigitalOcean
-- Docker
-- Nginx
-- Apache
-- GitHub Actions
-- CI/CD
-
----
+| Category | Technologies |
+|----------|--------------|
+| **Backend** | Laravel, PHP, Node.js, Express.js |
+| **Frontend** | React, Next.js, Vue.js, JavaScript, TypeScript, Bootstrap, Tailwind CSS, jQuery |
+| **Database** | MySQL, PostgreSQL, MongoDB, Redis |
+| **Cloud & DevOps** | AWS, Docker, GitHub Actions, CI/CD, Nginx, Apache |
+| **CMS & E-commerce** | WordPress, WooCommerce, Magento 2, BigCommerce |
+| **Mobile** | Kotlin (Android) |
+| **Blockchain** | Hyperledger Fabric, Corda |
+| **Machine Learning & AI** | TensorFlow, Hugging Face Transformers, T5, Python |
+| **Version Control** | Git, GitHub |
+| **Tools** | VS Code, Postman, Composer, npm, Yarn |
+| **Operating Systems** | Linux (Ubuntu), Windows |
 
 ## 🎯 Our Expertise
 
